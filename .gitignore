@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# logs
+*.log
+
+# credentials and tokens
+credentials.json
+token.json
+
+# Audio and generated csv files
+audio_analysis.csv
+"BFL Audio File/"
